@@ -2,7 +2,7 @@ import './App.css';
 
 function App() {
   return (
-    <div>
+    <div className='instructions'>
       <h1>Exercice : Découverte de React Router</h1>
       <p>Bienvenue dans cet exercice d'initiation à React Router !</p>
       
